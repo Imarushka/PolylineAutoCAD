@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u0421\u0410\u041F\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0DE9BD3-F053-47BE-9A81-2F8A9DB8B69A}|\u0421\u0410\u041F\\\u0421\u0410\u041F.csproj|d:\\files\\study\\2 \u043A\u0443\u0440\u0441\\\u043E\u043E\u043F\\\u0441\u0430\u043F\\\u0441\u0430\u043F\\polyline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0DE9BD3-F053-47BE-9A81-2F8A9DB8B69A}|\u0421\u0410\u041F\\\u0421\u0410\u041F.csproj|solutionrelative:\u0441\u0430\u043F\\polyline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0DE9BD3-F053-47BE-9A81-2F8A9DB8B69A}|\u0421\u0410\u041F\\\u0421\u0410\u041F.csproj|D:\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u0421\u0410\u041F\\\u0441\u0430\u043F\\polyline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E0DE9BD3-F053-47BE-9A81-2F8A9DB8B69A}|\u0421\u0410\u041F\\\u0421\u0410\u041F.csproj|solutionrelative:\u0441\u0430\u043F\\polyline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0DE9BD3-F053-47BE-9A81-2F8A9DB8B69A}|\u0421\u0410\u041F\\\u0421\u0410\u041F.csproj|D:\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u0421\u0410\u041F\\\u0441\u0430\u043F\\polyline.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0DE9BD3-F053-47BE-9A81-2F8A9DB8B69A}|\u0421\u0410\u041F\\\u0421\u0410\u041F.csproj|solutionrelative:\u0441\u0430\u043F\\polyline.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "polyline.Designer.cs",
+              "DocumentMoniker": "D:\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u0421\u0410\u041F\\\u0421\u0410\u041F\\polyline.Designer.cs",
+              "RelativeDocumentMoniker": "\u0421\u0410\u041F\\polyline.Designer.cs",
+              "ToolTip": "D:\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u0421\u0410\u041F\\\u0421\u0410\u041F\\polyline.Designer.cs",
+              "RelativeToolTip": "\u0421\u0410\u041F\\polyline.Designer.cs",
+              "ViewState": "AQIAABsBAAAAAAAAAAAAAEIBAABIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-28T06:53:24.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "polyline.cs",
+              "DocumentMoniker": "D:\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u0421\u0410\u041F\\\u0421\u0410\u041F\\polyline.cs",
+              "RelativeDocumentMoniker": "\u0421\u0410\u041F\\polyline.cs",
+              "ToolTip": "D:\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u0421\u0410\u041F\\\u0421\u0410\u041F\\polyline.cs",
+              "RelativeToolTip": "\u0421\u0410\u041F\\polyline.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-28T06:53:24.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "polyline.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u0421\u0410\u041F\\\u0421\u0410\u041F\\polyline.cs",
+              "RelativeDocumentMoniker": "\u0421\u0410\u041F\\polyline.cs",
+              "ToolTip": "D:\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u0421\u0410\u041F\\\u0421\u0410\u041F\\polyline.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "\u0421\u0410\u041F\\polyline.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-28T06:53:24.942Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

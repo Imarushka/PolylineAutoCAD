@@ -1,0 +1,16 @@
+D:\Files\Study\ООП\САП\САП\bin\Debug\САП.dll
+D:\Files\Study\ООП\САП\САП\bin\Debug\САП.pdb
+D:\Files\Study\ООП\САП\САП\obj\Debug\САП.csproj.AssemblyReference.cache
+D:\Files\Study\ООП\САП\САП\obj\Debug\САП.Properties.Resources.resources
+D:\Files\Study\ООП\САП\САП\obj\Debug\САП.csproj.GenerateResource.cache
+D:\Files\Study\ООП\САП\САП\obj\Debug\САП.csproj.CoreCompileInputs.cache
+D:\Files\Study\ООП\САП\САП\obj\Debug\САП.dll
+D:\Files\Study\ООП\САП\САП\obj\Debug\САП.pdb
+D:\Files\Study\ООП\САП\САП\obj\Debug\САП.polyline.resources
+D:\Files\Study\2 курс\ООП\САП\САП\obj\Debug\САП.csproj.AssemblyReference.cache
+D:\Files\Study\2 курс\ООП\САП\САП\obj\Debug\САП.polyline.resources
+D:\Files\Study\2 курс\ООП\САП\САП\obj\Debug\САП.Properties.Resources.resources
+D:\Files\Study\2 курс\ООП\САП\САП\obj\Debug\САП.csproj.GenerateResource.cache
+D:\Files\Study\2 курс\ООП\САП\САП\obj\Debug\САП.csproj.CoreCompileInputs.cache
+D:\Files\Study\2 курс\ООП\САП\САП\obj\Debug\САП.dll
+D:\Files\Study\2 курс\ООП\САП\САП\obj\Debug\САП.pdb
